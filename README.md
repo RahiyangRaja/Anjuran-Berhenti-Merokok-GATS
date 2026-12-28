@@ -131,10 +131,10 @@ Kode ini mencakup model utama, pengujian, prediksi marginal, dan analisis terbat
 - **Sampel perempuan kecil.** Hanya 36 responden, sehingga hasil menurut jenis kelamin sangat tidak pasti.
 - **Sebagian angka dihitung terpisah.** Rincian per kelompok dan interval pada simulasi di dashboard dihitung dengan Python dari data dan desain survei yang sama.
 
-## Tim
+## Penyusun
 
-- Rahiyang Raja Niskala P.
 - Rayyan Ilyas Fadani
+- Rahiyang Raja Niskala P.
 
 ## Referensi metode
 
