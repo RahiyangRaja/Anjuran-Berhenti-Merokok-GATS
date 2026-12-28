@@ -2,7 +2,7 @@
 
 Apakah perokok yang dianjurkan berhenti oleh tenaga kesehatan lebih sering mencoba berhenti? Proyek ini menganalisis 838 perokok aktif berusia 15 tahun ke atas yang berkunjung ke layanan kesehatan, dengan data Global Adult Tobacco Survey (GATS) Indonesia 2021. Metodenya regresi logistik biner yang memperhitungkan bobot, strata, dan klaster survei. Hasilnya disajikan dalam dashboard interaktif.
 
-- **Dashboard interaktif:** https://rahiyangraja.github.io/Anjuran-Berhenti-Merokok-GATS-2021/
+- **Dashboard interaktif:** [https://rahiyangraja.github.io/Anjuran-Berhenti-Merokok-GATS-2021/](https://rahiyangraja.github.io/Anjuran-Berhenti-Merokok-GATS/)
 - **Analisis:** [Analysis_Anjuran_Upaya_Berhenti_Merokok_GATS_2021.R](Analysis_Anjuran_Upaya_Berhenti_Merokok_GATS_2021.R)
 
 ## Temuan utama
